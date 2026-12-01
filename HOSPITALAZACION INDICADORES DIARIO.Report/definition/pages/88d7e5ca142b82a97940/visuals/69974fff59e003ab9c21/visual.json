@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "69974fff59e003ab9c21",
   "position": {
-    "x": 130,
-    "y": 296,
+    "x": 260.57142857142856,
+    "y": 296.57142857142856,
     "z": 3000,
-    "height": 768,
-    "width": 1686,
-    "tabOrder": 2000
+    "height": 728.57142857142856,
+    "width": 1470.8571428571427,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -35,15 +35,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "CAMAS"
+                      "Entity": "GERENCIA"
                     }
                   },
                   "Property": "ESTACION NOMBRE"
                 }
               },
-              "queryRef": "CAMAS.ESTACION NOMBRE",
-              "nativeQueryRef": "ESTACION NOMBRE",
-              "active": false
+              "queryRef": "GERENCIA.ESTACION NOMBRE",
+              "nativeQueryRef": "ESTACION",
+              "active": true,
+              "displayName": "ESTACION"
             }
           ]
         },
@@ -126,8 +127,8 @@
                 }
               },
               "queryRef": "Sum(df_paciente_dia.PACIENTEDIA)",
-              "nativeQueryRef": "TOTAL PACIENTE DÍA",
-              "displayName": "TOTAL PACIENTE DÍA"
+              "nativeQueryRef": "TOTAL PACIENTES DÍAS",
+              "displayName": "TOTAL PACIENTES DÍAS"
             },
             {
               "field": {
@@ -141,22 +142,8 @@
                 }
               },
               "queryRef": "CAMAS.Promedio Días Estancia",
-              "nativeQueryRef": "PROMEDIO DÍA ESTANCIA",
-              "displayName": "PROMEDIO DÍA ESTANCIA"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CAMAS"
-                    }
-                  },
-                  "Property": "RENDIMIENTO CAMA"
-                }
-              },
-              "queryRef": "CAMAS.RENDIMIENTO CAMA",
-              "nativeQueryRef": "RENDIMIENTO CAMA"
+              "nativeQueryRef": "PROMEDIO DÍAS ESTANCIAS",
+              "displayName": "PROMEDIO DÍAS ESTANCIAS"
             },
             {
               "field": {
@@ -204,13 +191,26 @@
           },
           {
             "queryRefs": [
-              "CAMAS.ESTACION NOMBRE"
+              "GERENCIA.ESTACION NOMBRE"
             ],
             "isCollapsed": true,
             "isPinned": true
           }
         ],
-        "root": {}
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'TORAX Y CARDIOVASCULAR'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
       }
     ],
     "objects": {
@@ -498,211 +498,6 @@
                 }
               }
             ],
-            "metadata": "CAMAS.RENDIMIENTO CAMA"
-          }
-        },
-        {
-          "properties": {
-            "icon": {
-              "kind": "Icon",
-              "layout": {
-                "expr": {
-                  "Literal": {
-                    "Value": "'Before'"
-                  }
-                }
-              },
-              "verticalAlignment": {
-                "expr": {
-                  "Literal": {
-                    "Value": "'Top'"
-                  }
-                }
-              },
-              "value": {
-                "expr": {
-                  "Conditional": {
-                    "Cases": [
-                      {
-                        "Condition": {
-                          "And": {
-                            "Left": {
-                              "Comparison": {
-                                "ComparisonKind": 2,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "3D"
-                                  }
-                                }
-                              }
-                            },
-                            "Right": {
-                              "Comparison": {
-                                "ComparisonKind": 4,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "200D"
-                                  }
-                                }
-                              }
-                            }
-                          }
-                        },
-                        "Value": {
-                          "Literal": {
-                            "Value": "'CircleGreenPatternFill'"
-                          }
-                        }
-                      },
-                      {
-                        "Condition": {
-                          "And": {
-                            "Left": {
-                              "Comparison": {
-                                "ComparisonKind": 2,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "2.4D"
-                                  }
-                                }
-                              }
-                            },
-                            "Right": {
-                              "Comparison": {
-                                "ComparisonKind": 3,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "3D"
-                                  }
-                                }
-                              }
-                            }
-                          }
-                        },
-                        "Value": {
-                          "Literal": {
-                            "Value": "'CircleYellowPatternFill'"
-                          }
-                        }
-                      },
-                      {
-                        "Condition": {
-                          "And": {
-                            "Left": {
-                              "Comparison": {
-                                "ComparisonKind": 2,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "-200D"
-                                  }
-                                }
-                              }
-                            },
-                            "Right": {
-                              "Comparison": {
-                                "ComparisonKind": 3,
-                                "Left": {
-                                  "Measure": {
-                                    "Expression": {
-                                      "SourceRef": {
-                                        "Entity": "CAMAS"
-                                      }
-                                    },
-                                    "Property": "RENDIMIENTO CAMA"
-                                  }
-                                },
-                                "Right": {
-                                  "Literal": {
-                                    "Value": "2.4D"
-                                  }
-                                }
-                              }
-                            }
-                          }
-                        },
-                        "Value": {
-                          "Literal": {
-                            "Value": "'CircleRedPatternFill'"
-                          }
-                        }
-                      }
-                    ]
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 0
-                }
-              }
-            ],
-            "metadata": "CAMAS.RENDIMIENTO CAMA"
-          }
-        },
-        {
-          "properties": {},
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
             "metadata": "CAMAS.Ocupacion_Camas"
           }
         },
@@ -847,66 +642,8 @@
                                   }
                                 },
                                 "Right": {
-                                  "RangePercent": {
-                                    "Min": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 3
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Max": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 4
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Percent": 0.875
+                                  "Literal": {
+                                    "Value": "87.5D"
                                   }
                                 }
                               }
@@ -925,66 +662,8 @@
                                   }
                                 },
                                 "Right": {
-                                  "RangePercent": {
-                                    "Min": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 3
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Max": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 4
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Percent": 0.925
+                                  "Literal": {
+                                    "Value": "92.5D"
                                   }
                                 }
                               }
@@ -1014,66 +693,8 @@
                                   }
                                 },
                                 "Right": {
-                                  "RangePercent": {
-                                    "Min": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 3
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Max": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 4
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Percent": 0.85
+                                  "Literal": {
+                                    "Value": "85D"
                                   }
                                 }
                               }
@@ -1092,66 +713,8 @@
                                   }
                                 },
                                 "Right": {
-                                  "RangePercent": {
-                                    "Min": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 3
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Max": {
-                                      "ScopedEval": {
-                                        "Expression": {
-                                          "Aggregation": {
-                                            "Expression": {
-                                              "ScopedEval": {
-                                                "Expression": {
-                                                  "Measure": {
-                                                    "Expression": {
-                                                      "SourceRef": {
-                                                        "Entity": "CAMAS"
-                                                      }
-                                                    },
-                                                    "Property": "Ocupacion_Camas"
-                                                  }
-                                                },
-                                                "Scope": [
-                                                  {
-                                                    "AllRolesRef": {}
-                                                  }
-                                                ]
-                                              }
-                                            },
-                                            "Function": 4
-                                          }
-                                        },
-                                        "Scope": []
-                                      }
-                                    },
-                                    "Percent": 0.875
+                                  "Literal": {
+                                    "Value": "87.5D"
                                   }
                                 }
                               }
@@ -1179,66 +742,8 @@
                               }
                             },
                             "Right": {
-                              "RangePercent": {
-                                "Min": {
-                                  "ScopedEval": {
-                                    "Expression": {
-                                      "Aggregation": {
-                                        "Expression": {
-                                          "ScopedEval": {
-                                            "Expression": {
-                                              "Measure": {
-                                                "Expression": {
-                                                  "SourceRef": {
-                                                    "Entity": "CAMAS"
-                                                  }
-                                                },
-                                                "Property": "Ocupacion_Camas"
-                                              }
-                                            },
-                                            "Scope": [
-                                              {
-                                                "AllRolesRef": {}
-                                              }
-                                            ]
-                                          }
-                                        },
-                                        "Function": 3
-                                      }
-                                    },
-                                    "Scope": []
-                                  }
-                                },
-                                "Max": {
-                                  "ScopedEval": {
-                                    "Expression": {
-                                      "Aggregation": {
-                                        "Expression": {
-                                          "ScopedEval": {
-                                            "Expression": {
-                                              "Measure": {
-                                                "Expression": {
-                                                  "SourceRef": {
-                                                    "Entity": "CAMAS"
-                                                  }
-                                                },
-                                                "Property": "Ocupacion_Camas"
-                                              }
-                                            },
-                                            "Scope": [
-                                              {
-                                                "AllRolesRef": {}
-                                              }
-                                            ]
-                                          }
-                                        },
-                                        "Function": 4
-                                      }
-                                    },
-                                    "Scope": []
-                                  }
-                                },
-                                "Percent": 0.85
+                              "Literal": {
+                                "Value": "85D"
                               }
                             }
                           }
@@ -1326,7 +831,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "263.8835896919627D"
+                  "Value": "281.03456302917664D"
                 }
               }
             }
@@ -1396,21 +901,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "253.95982145788196D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CAMAS.RENDIMIENTO CAMA"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "215.77235671199475D"
+                  "Value": "236.3661309586041D"
                 }
               }
             }
@@ -1748,34 +1239,6 @@
         },
         {
           "properties": {
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "1L"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Center'"
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CAMAS.RENDIMIENTO CAMA"
-          }
-        },
-        {
-          "properties": {
             "styleTotal": {
               "expr": {
                 "Literal": {
@@ -1916,5 +1379,156 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e75b3f7c214967793478",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "GERENCIA"
+              }
+            },
+            "Property": "DEPARTAMENTO"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e3e3eb03fc35a7bc2559",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "GERENCIA"
+              }
+            },
+            "Property": "ESTACION NOMBRE"
+          }
+        },
+        "type": "Categorical",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "c75d94938aca9573b6a1",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "CAMAS"
+                  }
+                },
+                "Property": "CAMAS"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "134aab1e9b95bbb85a19",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "df_ingresos_dia"
+                  }
+                },
+                "Property": "INGRESOS"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "aad4311386038634096a",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "df_egresos_dia"
+                  }
+                },
+                "Property": "EGRESO"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7c8b1446917c77742ad7",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "df_paciente_dia"
+                  }
+                },
+                "Property": "PACIENTEDIA"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f906488b700df706ae5c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CAMAS"
+              }
+            },
+            "Property": "PROMEDIO DÍAS ESTANCIA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3133d1e104df3db3467c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CAMAS"
+              }
+            },
+            "Property": "Ocupacion_Camas"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

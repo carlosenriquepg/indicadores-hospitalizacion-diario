@@ -1,0 +1,63 @@
+table df_uci_dia
+	lineageTag: 57308ddc-a221-4a09-95f9-34f97efb95e1
+
+	measure 'PROMEDIO DÍAS ESTANCIA UCI' =
+			
+			DIVIDE(
+			    SUM(df_uci_dia[DIAS_UCI]),
+			    SUM(df_uci_dia[EGRESOS]),
+			    0
+			)
+		lineageTag: 22c4242f-f1c6-4e49-90f8-12b057e1746c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FEC_EGRESO
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 50be6a04-3c49-4801-960b-9c2161b6f921
+		summarizeBy: none
+		sourceColumn: FEC_EGRESO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ESTACION
+		dataType: string
+		lineageTag: 18023fc0-b437-4b56-960f-628fd547e89e
+		summarizeBy: none
+		sourceColumn: ESTACION
+
+		annotation SummarizationSetBy = Automatic
+
+	column EGRESOS
+		dataType: int64
+		formatString: 0
+		lineageTag: 67de811a-cd1a-4c03-aa37-8fd59b2a5b81
+		summarizeBy: sum
+		sourceColumn: EGRESOS
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIAS_UCI
+		dataType: int64
+		formatString: 0
+		lineageTag: 52152500-4a7f-4bb7-826d-6a82d8907f62
+		summarizeBy: sum
+		sourceColumn: DIAS_UCI
+
+		annotation SummarizationSetBy = Automatic
+
+	partition df_uci_dia = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\df_uci_dia.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"FEC_EGRESO", type date}, {"ESTACION", type text}, {"EGRESOS", Int64.Type}, {"DIAS_UCI", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

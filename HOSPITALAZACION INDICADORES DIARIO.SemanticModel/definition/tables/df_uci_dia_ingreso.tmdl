@@ -1,0 +1,43 @@
+table df_uci_dia_ingreso
+	lineageTag: 282b03ce-1fbd-40db-8e5c-8d1c1b766ae4
+
+	column FEC_INTER
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bfe98bdc-e2ae-4297-a8a2-1b7051d95cf6
+		summarizeBy: none
+		sourceColumn: FEC_INTER
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ESTACION
+		dataType: string
+		lineageTag: 3d31feac-52cb-4c4a-ad72-b4eb3a702384
+		summarizeBy: none
+		sourceColumn: ESTACION
+
+		annotation SummarizationSetBy = Automatic
+
+	column INGRESOS
+		dataType: int64
+		formatString: 0
+		lineageTag: b9b59497-cbce-4e38-b2f7-86a2b43f8273
+		summarizeBy: sum
+		sourceColumn: INGRESOS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition df_uci_dia_ingreso = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\df_uci_dia_ingreso.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"FEC_INTER", type date}, {"ESTACION", type text}, {"INGRESOS", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

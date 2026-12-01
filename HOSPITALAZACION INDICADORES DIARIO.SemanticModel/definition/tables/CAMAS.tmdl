@@ -78,10 +78,9 @@ table CAMAS
 				  Origen = Excel.Workbook(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\CAMAS.xlsx"), null, true),
 				  #"Navegación 1" = Origen{[Item = "Hoja1", Kind = "Sheet"]}[Data],
 				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
-				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"ESTACION", type text}, {"CAMAS", Int64.Type}, {"CAMHOSPI", type text}}, "es"),
-				  #"Filas filtradas" = Table.SelectRows(#"Tipo de columna cambiado", each ([CAMHOSPI] = "HOSPI"))
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"ESTACION", type text}, {"CAMAS", Int64.Type}, {"CAMHOSPI", type text}}, "es")
 				in
-				  #"Filas filtradas"
+				  #"Tipo de columna cambiado"
 
 	annotation PBI_ResultType = Table
 

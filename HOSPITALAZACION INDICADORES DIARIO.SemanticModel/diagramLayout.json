@@ -10,8 +10,8 @@
       "nodes": [
         {
           "location": {
-            "x": 831.4309693554153,
-            "y": 450.94926526227061
+            "x": 843.83189635541532,
+            "y": 344.27268555937479
           },
           "nodeIndex": "df_egresos_dia",
           "nodeLineageTag": "ba63277e-3ac5-4c52-bb6d-1734a08a05ba",
@@ -19,15 +19,93 @@
             "height": 152,
             "width": 234
           },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 839.12576306590245,
+            "y": 0
+          },
+          "nodeIndex": "df_ingresos_dia",
+          "nodeLineageTag": "200b3ed7-366e-4d18-ab4c-09f9b81d5fa0",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 455.48436555081213,
+            "y": 249.65598147123276
+          },
+          "nodeIndex": "GERENCIA",
+          "nodeLineageTag": "224d2e1a-cc6e-475c-8025-94c0f1bf2d07",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1456.4343242322807,
+            "y": 199.47341377382037
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "769ed59e-29f9-47a3-9e5d-a3b27ef7884c",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 47.286180303914136,
+            "y": 20.755272069223793
+          },
+          "nodeIndex": "CAMAS",
+          "nodeLineageTag": "8639f5f4-27f3-4e42-a058-5d262b37f8de",
+          "size": {
+            "height": 266.92145811383045,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 847.90878715316717,
+            "y": 172.25739862210975
+          },
+          "nodeIndex": "df_paciente_dia",
+          "nodeLineageTag": "75662435-da8a-4dd1-8368-74a1253c2b1f",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 0.67711455403002674,
+            "y": 700.27456338131162
+          },
+          "nodeIndex": "fechaActulizacion",
+          "nodeLineageTag": "7c89f643-56da-4b4a-9617-9721df69f828",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
           "zIndex": 1
         },
         {
           "location": {
-            "x": 824.95327506590252,
-            "y": 31.745125385470466
+            "x": 0,
+            "y": 827.93301577929833
           },
-          "nodeIndex": "df_ingresos_dia",
-          "nodeLineageTag": "200b3ed7-366e-4d18-ab4c-09f9b81d5fa0",
+          "nodeIndex": "glosario",
+          "nodeLineageTag": "ff4799a3-bb03-45f5-a0d1-edb6cb8602e2",
           "size": {
             "height": 152,
             "width": 234
@@ -36,85 +114,46 @@
         },
         {
           "location": {
-            "x": 483.92618622475,
-            "y": 251.23608261978487
+            "x": 848.11220643083323,
+            "y": 513.17235263151656
           },
-          "nodeIndex": "GERENCIA",
-          "nodeLineageTag": "224d2e1a-cc6e-475c-8025-94c0f1bf2d07",
+          "nodeIndex": "df_uci_dia",
+          "nodeLineageTag": "57308ddc-a221-4a09-95f9-34f97efb95e1",
           "size": {
             "height": 176,
             "width": 234
           },
-          "zIndex": 3
+          "zIndex": 9
         },
         {
           "location": {
-            "x": 1154.6350048588286,
-            "y": 205.79381836802881
+            "x": 845.22834923289633,
+            "y": 712.16752200000019
           },
-          "nodeIndex": "Calendario",
-          "nodeLineageTag": "769ed59e-29f9-47a3-9e5d-a3b27ef7884c",
+          "nodeIndex": "df_uci_dia_ingreso",
+          "nodeLineageTag": "282b03ce-1fbd-40db-8e5c-8d1c1b766ae4",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 868.68825279361272,
+            "y": 866.22102380354136
+          },
+          "nodeIndex": "df_egresos_profesional",
+          "nodeLineageTag": "ee352073-799d-423b-a402-bd67f560157b",
           "size": {
             "height": 200,
-            "width": 234
-          },
-          "zIndex": 6
-        },
-        {
-          "location": {
-            "x": 277.00350621261481,
-            "y": 0
-          },
-          "nodeIndex": "CAMAS",
-          "nodeLineageTag": "8639f5f4-27f3-4e42-a058-5d262b37f8de",
-          "size": {
-            "height": 237.32546202181371,
-            "width": 234
-          },
-          "zIndex": 4
-        },
-        {
-          "location": {
-            "x": 826.65005515316716,
-            "y": 259.44680732500558
-          },
-          "nodeIndex": "df_paciente_dia",
-          "nodeLineageTag": "75662435-da8a-4dd1-8368-74a1253c2b1f",
-          "size": {
-            "height": 152,
-            "width": 234
-          },
-          "zIndex": 5
-        },
-        {
-          "location": {
-            "x": 1161.6314986462137,
-            "y": 249.47463263113531
-          },
-          "nodeIndex": "fechaActulizacion",
-          "nodeLineageTag": "7c89f643-56da-4b4a-9617-9721df69f828",
-          "size": {
-            "height": 104,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 1168.6279924335988,
-            "y": 225.47463263113531
-          },
-          "nodeIndex": "glosario",
-          "nodeLineageTag": "ff4799a3-bb03-45f5-a0d1-edb6cb8602e2",
-          "size": {
-            "height": 152,
             "width": 234
           },
           "zIndex": 0
         }
       ],
       "name": "Todas las tablas",
-      "zoomValue": 63.287087723234038,
+      "zoomValue": 70.955543900968834,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

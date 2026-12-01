@@ -33,6 +33,14 @@ table GERENCIA
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'ESTACION NOMBRE'
+		dataType: string
+		lineageTag: 3f8e6e6a-22c1-4162-a616-842e70664737
+		summarizeBy: none
+		sourceColumn: ESTACION NOMBRE
+
+		annotation SummarizationSetBy = Automatic
+
 	partition GERENCIA = m
 		mode: import
 		source =

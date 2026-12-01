@@ -38,3 +38,27 @@ relationship c31ff4da-a37c-4d4d-9717-eebcfdeae34c
 	fromColumn: fechaActulizacion.fechaActulizacion
 	toColumn: LocalDateTable_fb1be4cb-2326-4b10-8514-c2b32b6ca468.Date
 
+relationship AutoDetected_4e836e7d-59d4-44d4-94f8-71342648f416
+	fromColumn: df_uci_dia.ESTACION
+	toColumn: GERENCIA.ESTACION_ENFERMERIA
+
+relationship 32cb6d94-9e18-3fc0-5cad-7a0c0e85201f
+	fromColumn: df_uci_dia.FEC_EGRESO
+	toColumn: Calendario.Date
+
+relationship AutoDetected_f98e741f-9c42-487f-996b-c1e34f8d133a
+	fromColumn: df_uci_dia_ingreso.ESTACION
+	toColumn: GERENCIA.ESTACION_ENFERMERIA
+
+relationship cb23d746-9c7a-acab-25cc-77440b9b9c39
+	fromColumn: df_uci_dia_ingreso.FEC_INTER
+	toColumn: Calendario.Date
+
+relationship AutoDetected_2d886c8f-1ea6-4071-b2df-bd7c212e7c2a
+	fromColumn: df_egresos_profesional.ESTACION
+	toColumn: GERENCIA.ESTACION_ENFERMERIA
+
+relationship b73f78db-6f7c-39c0-b512-de8bde6051cc
+	fromColumn: df_egresos_profesional.FECHA
+	toColumn: Calendario.Date
+

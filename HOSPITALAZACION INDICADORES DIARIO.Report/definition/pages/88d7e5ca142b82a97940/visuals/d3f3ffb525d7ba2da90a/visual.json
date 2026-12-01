@@ -1,20 +1,55 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "d3f3ffb525d7ba2da90a",
   "position": {
-    "x": 1332,
-    "y": 122,
+    "x": 1318.3333333333335,
+    "y": 121.66666666666667,
     "z": 7000,
-    "height": 160,
-    "width": 588,
-    "tabOrder": 6000
+    "height": 161.14285714285714,
+    "width": 601.71428571428567,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "image",
     "objects": {
       "image": [
         {
-          "properties": {}
+          "properties": {
+            "sourceFile": {
+              "image": {
+                "name": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'indicadores_2indi.jfif'"
+                    }
+                  }
+                },
+                "url": {
+                  "expr": {
+                    "ResourcePackageItem": {
+                      "PackageName": "RegisteredResources",
+                      "PackageType": 1,
+                      "ItemName": "indicadores_2indi9799172811768223.jfif"
+                    }
+                  }
+                },
+                "scaling": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'Normal'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
         }
       ]
     },

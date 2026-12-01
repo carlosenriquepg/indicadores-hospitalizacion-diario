@@ -710,7 +710,7 @@ cultureInfo es-ES
 			          }
 			        },
 			        {
-			          "PROMEDIO DÍA ESTANCIA": {
+			          "PROMEDIO DÍAS ESTANCIAS": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -1016,306 +1016,575 @@ cultureInfo es-ES
 			          }
 			        }
 			      ]
+			    },
+			    "gerencia.estacion_nombre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERENCIA",
+			          "ConceptualProperty": "ESTACION NOMBRE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estacion nombre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ESTACION": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "glosario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "glosario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "glosario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "glosario.definición": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "glosario",
+			          "ConceptualProperty": "Definición"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "definición": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "glosario.forma_de_calcular": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "glosario",
+			          "ConceptualProperty": "Forma de Calcular"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "forma de calcular": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "glosario.orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "glosario",
+			          "ConceptualProperty": "ORDEN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orden": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "glosario.variable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "glosario",
+			          "ConceptualProperty": "Variables"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variable": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moveable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "movable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "erratic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "up-and-down": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "wavering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "varying": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "changing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "fluctuating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "irregular": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "df uci dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "df_uci_dia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia.fec_egreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia",
+			          "ConceptualProperty": "FEC_EGRESO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fec egreso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FEC_EGRESO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "df_uci_dia.estacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia",
+			          "ConceptualProperty": "ESTACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "estacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia.egreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia",
+			          "ConceptualProperty": "EGRESOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "egreso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia.dias_uci": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia",
+			          "ConceptualProperty": "DIAS_UCI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias uci": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DIAS_UCI": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "uci": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "df_paciente_dia.tipo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_paciente_dia",
+			          "ConceptualProperty": "TIPO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia.promedio_días_estancia_uci": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia",
+			          "ConceptualProperty": "PROMEDIO DÍAS ESTANCIA UCI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio días estancia uci": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PROMEDIO DÍAS ESTANCIA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia_ingreso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "df uci dia ingreso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "df_uci_dia_ingreso": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso.fec_inter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia_ingreso",
+			          "ConceptualProperty": "FEC_INTER"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fec inter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FEC_INTER": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "df_uci_dia_ingreso.estacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia_ingreso",
+			          "ConceptualProperty": "ESTACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "estacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso.ingreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_uci_dia_ingreso",
+			          "ConceptualProperty": "INGRESOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingreso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "df egresos profesional": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "df egreso profesional": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "df_egresos_profesional": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional",
+			          "ConceptualProperty": "FECHA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "df_egresos_profesional.estacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional",
+			          "ConceptualProperty": "ESTACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "estacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional.profesional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional",
+			          "ConceptualProperty": "PROFESIONAL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "profesional": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional.egreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional",
+			          "ConceptualProperty": "EGRESO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "egreso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional.dias_hospit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "df_egresos_profesional",
+			          "ConceptualProperty": "DIAS_HOSPIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias hospit": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DIAS_HOSPIT": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
-			    "fecha_actulizacion_fecha_actulizacion_me_has_fecha_actulizacion_fecha_actulizacion_día": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.me": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.día": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.día"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "me_have_días"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "días_have_me"
-			        },
-			        {
-			          "Preposition": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
-			            },
-			            "Prepositions": [
-			              {
-			                "in": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "días_are_in_me1"
-			        }
-			      ]
-			    },
-			    "fecha_actulizacion_fecha_actulizacion_trimestre_has_fecha_actulizacion_fecha_actulizacion_me": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.me": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "trimestres_have_me"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "me_have_trimestres"
-			        },
-			        {
-			          "Preposition": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            },
-			            "Prepositions": [
-			              {
-			                "in": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "me_are_in_trimestres1"
-			        }
-			      ]
-			    },
-			    "fecha_actulizacion_fecha_actulizacion_año_has_fecha_actulizacion_fecha_actulizacion_trimestre": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.año": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.año"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "años_have_trimestres"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "trimestres_have_años"
-			        },
-			        {
-			          "Preposition": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            },
-			            "Prepositions": [
-			              {
-			                "in": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "trimestres_are_in_años1"
-			        }
-			      ]
-			    },
-			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_día": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.día": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.día"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_días"
-			        }
-			      ]
-			    },
-			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_me": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.me": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_me"
-			        }
-			      ]
-			    },
-			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_trimestre": {
-			      "Binding": {
-			        "ConceptualEntity": "fechaActulizacion"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			          }
-			        },
-			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
-			          "Target": {
-			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
-			            },
-			            "Object": {
-			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_trimestres"
-			        }
-			      ]
-			    },
 			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_año": {
 			      "Binding": {
 			        "ConceptualEntity": "fechaActulizacion"
@@ -1411,7 +1680,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "me_have_días1"
+			          "ID": "me_have_días"
 			        },
 			        {
 			          "Attribute": {
@@ -1424,7 +1693,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "días_have_me1"
+			          "ID": "días_have_me"
 			        },
 			        {
 			          "Preposition": {
@@ -1477,7 +1746,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "trimestres_have_me1"
+			          "ID": "trimestres_have_me"
 			        },
 			        {
 			          "Attribute": {
@@ -1490,7 +1759,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "me_have_trimestres1"
+			          "ID": "me_have_trimestres"
 			        },
 			        {
 			          "Preposition": {
@@ -1543,7 +1812,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "años_have_trimestres1"
+			          "ID": "años_have_trimestres"
 			        },
 			        {
 			          "Attribute": {
@@ -1556,7 +1825,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "trimestres_have_años1"
+			          "ID": "trimestres_have_años"
 			        },
 			        {
 			          "Preposition": {
@@ -1609,7 +1878,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_días1"
+			          "ID": "jerarquía_de_fechas_have_días"
 			        }
 			      ]
 			    },
@@ -1642,7 +1911,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_me1"
+			          "ID": "jerarquía_de_fechas_have_me"
 			        }
 			      ]
 			    },
@@ -1675,7 +1944,7 @@ cultureInfo es-ES
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "jerarquía_de_fechas_have_trimestres1"
+			          "ID": "jerarquía_de_fechas_have_trimestres"
 			        }
 			      ]
 			    },
@@ -1742,6 +2011,282 @@ cultureInfo es-ES
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dates_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional_has_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_df_egresos_profesionals"
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional_has_gerencia": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "gerencia": {
+			          "Target": {
+			            "Entity": "gerencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "gerencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_gerencias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gerencia"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gerencias_have_df_egresos_profesionals"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso_has_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia_ingreso"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia_ingreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso"
+			          }
+			        },
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia_ingreso"
+			            },
+			            "Object": {
+			              "Role": "calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dia_ingresos_have_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia_ingreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_df_uci_dia_ingresos"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso_has_gerencia": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia_ingreso"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia_ingreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso"
+			          }
+			        },
+			        "gerencia": {
+			          "Target": {
+			            "Entity": "gerencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia_ingreso"
+			            },
+			            "Object": {
+			              "Role": "gerencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dia_ingresos_have_gerencias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gerencia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia_ingreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gerencias_have_df_uci_dia_ingresos"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_df_uci_dias"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_gerencia": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "gerencia": {
+			          "Target": {
+			            "Entity": "gerencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "gerencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_gerencias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gerencia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gerencias_have_df_uci_dias"
 			        }
 			      ]
 			    },
@@ -2087,6 +2632,534 @@ cultureInfo es-ES
 			        }
 			      ]
 			    },
+			    "df_egresos_profesional_has_dias_hospit": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "df_egresos_profesional.dias_hospit": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional.dias_hospit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional.dias_hospit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_dias_hospits"
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional_has_egreso": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "df_egresos_profesional.egreso": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional.egreso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional.egreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_egresos"
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional_has_profesional": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "df_egresos_profesional.profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional.profesional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional.profesional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_profesionals"
+			        }
+			      ]
+			    },
+			    "df_egresos_profesional_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "df_egresos_profesional"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_egresos_profesional": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional"
+			          }
+			        },
+			        "df_egresos_profesional.fecha": {
+			          "Target": {
+			            "Entity": "df_egresos_profesional.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_egresos_profesional"
+			            },
+			            "Object": {
+			              "Role": "df_egresos_profesional.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_egresos_profesionals_have_fechas"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso_has_ingreso": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia_ingreso"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia_ingreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso"
+			          }
+			        },
+			        "df_uci_dia_ingreso.ingreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso.ingreso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia_ingreso"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia_ingreso.ingreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dia_ingresos_have_ingresos"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_ingreso_has_fec_inter": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia_ingreso"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia_ingreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso"
+			          }
+			        },
+			        "df_uci_dia_ingreso.fec_inter": {
+			          "Target": {
+			            "Entity": "df_uci_dia_ingreso.fec_inter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia_ingreso"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia_ingreso.fec_inter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dia_ingresos_have_fec_inter"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_promedio_días_estancia_uci": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "df_uci_dia.promedio_días_estancia_uci": {
+			          "Target": {
+			            "Entity": "df_uci_dia.promedio_días_estancia_uci"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia.promedio_días_estancia_uci"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_promedio_días_estancia_uci"
+			        }
+			      ]
+			    },
+			    "df_paciente_dia_has_tipo": {
+			      "Binding": {
+			        "ConceptualEntity": "df_paciente_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_paciente_dia": {
+			          "Target": {
+			            "Entity": "df_paciente_dia"
+			          }
+			        },
+			        "df_paciente_dia.tipo": {
+			          "Target": {
+			            "Entity": "df_paciente_dia.tipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_paciente_dia"
+			            },
+			            "Object": {
+			              "Role": "df_paciente_dia.tipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_paciente_dias_have_tipos"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_dias_uci": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "df_uci_dia.dias_uci": {
+			          "Target": {
+			            "Entity": "df_uci_dia.dias_uci"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia.dias_uci"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_dias_uci"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_egreso": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "df_uci_dia.egreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia.egreso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia.egreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_egresos"
+			        }
+			      ]
+			    },
+			    "df_uci_dia_has_fec_egreso": {
+			      "Binding": {
+			        "ConceptualEntity": "df_uci_dia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "df_uci_dia": {
+			          "Target": {
+			            "Entity": "df_uci_dia"
+			          }
+			        },
+			        "df_uci_dia.fec_egreso": {
+			          "Target": {
+			            "Entity": "df_uci_dia.fec_egreso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "df_uci_dia"
+			            },
+			            "Object": {
+			              "Role": "df_uci_dia.fec_egreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "df_uci_dias_have_fec_egresos"
+			        }
+			      ]
+			    },
+			    "glosario_has_variable": {
+			      "Binding": {
+			        "ConceptualEntity": "glosario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "glosario": {
+			          "Target": {
+			            "Entity": "glosario"
+			          }
+			        },
+			        "glosario.variable": {
+			          "Target": {
+			            "Entity": "glosario.variable"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "glosario"
+			            },
+			            "Object": {
+			              "Role": "glosario.variable"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "glosarios_have_variables"
+			        }
+			      ]
+			    },
+			    "glosario_has_orden": {
+			      "Binding": {
+			        "ConceptualEntity": "glosario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "glosario": {
+			          "Target": {
+			            "Entity": "glosario"
+			          }
+			        },
+			        "glosario.orden": {
+			          "Target": {
+			            "Entity": "glosario.orden"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "glosario"
+			            },
+			            "Object": {
+			              "Role": "glosario.orden"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "glosarios_have_ordens"
+			        }
+			      ]
+			    },
+			    "glosario_has_forma_de_calcular": {
+			      "Binding": {
+			        "ConceptualEntity": "glosario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "glosario": {
+			          "Target": {
+			            "Entity": "glosario"
+			          }
+			        },
+			        "glosario.forma_de_calcular": {
+			          "Target": {
+			            "Entity": "glosario.forma_de_calcular"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "glosario"
+			            },
+			            "Object": {
+			              "Role": "glosario.forma_de_calcular"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "glosarios_have_forma_de_calculars"
+			        }
+			      ]
+			    },
+			    "glosario_has_definición": {
+			      "Binding": {
+			        "ConceptualEntity": "glosario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "glosario": {
+			          "Target": {
+			            "Entity": "glosario"
+			          }
+			        },
+			        "glosario.definición": {
+			          "Target": {
+			            "Entity": "glosario.definición"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "glosario"
+			            },
+			            "Object": {
+			              "Role": "glosario.definición"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "glosarios_have_definicións"
+			        }
+			      ]
+			    },
+			    "gerencia_has_estacion_nombre": {
+			      "Binding": {
+			        "ConceptualEntity": "GERENCIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gerencia": {
+			          "Target": {
+			            "Entity": "gerencia"
+			          }
+			        },
+			        "gerencia.estacion_nombre": {
+			          "Target": {
+			            "Entity": "gerencia.estacion_nombre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gerencia"
+			            },
+			            "Object": {
+			              "Role": "gerencia.estacion_nombre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gerencias_have_estacion_nombres"
+			        }
+			      ]
+			    },
 			    "fecha_actulizacion_has_fecha_actulizacion": {
 			      "Binding": {
 			        "ConceptualEntity": "fechaActulizacion"
@@ -2216,6 +3289,39 @@ cultureInfo es-ES
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "df_paciente_dias_have_ocupacion_camas"
+			        }
+			      ]
+			    },
+			    "calendario_has_camas_ocupacion_camas": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "camas.ocupacion_camas": {
+			          "Target": {
+			            "Entity": "camas.ocupacion_camas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "camas.ocupacion_camas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_ocupacion_camas"
 			        }
 			      ]
 			    },
@@ -2975,6 +4081,303 @@ cultureInfo es-ES
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "df_egresos_dias_have_fechas"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres1"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_me": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.me": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me1"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_jerarquía_de_fecha_has_fecha_actulizacion_fecha_actulizacion_día": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.día": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días1"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_año_has_fecha_actulizacion_fecha_actulizacion_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.año": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.año"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años1"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_trimestre_has_fecha_actulizacion_fecha_actulizacion_me": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.trimestre": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.me": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres1"
+			        }
+			      ]
+			    },
+			    "fecha_actulizacion_fecha_actulizacion_me_has_fecha_actulizacion_fecha_actulizacion_día": {
+			      "Binding": {
+			        "ConceptualEntity": "fechaActulizacion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fecha_actulizacion.fecha_actulizacion.me": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.me"
+			          }
+			        },
+			        "fecha_actulizacion.fecha_actulizacion.día": {
+			          "Target": {
+			            "Entity": "fecha_actulizacion.fecha_actulizacion.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
+			            },
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fecha_actulizacion.fecha_actulizacion.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me1"
 			        }
 			      ]
 			    }

@@ -1,19 +1,14 @@
 table glosario
 	lineageTag: ff4799a3-bb03-45f5-a0d1-edb6cb8602e2
 
-	column Indicador
-		dataType: string
-		lineageTag: 2d4212ff-fe27-4807-b2e8-83a63934d113
-		summarizeBy: none
-		sourceColumn: Indicador
-
-		annotation SummarizationSetBy = Automatic
-
 	column Definición
 		dataType: string
 		lineageTag: b790b336-593d-465e-b3e8-aa75df9442fa
 		summarizeBy: none
 		sourceColumn: Definición
+		sortByColumn: ORDEN
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
@@ -22,6 +17,25 @@ table glosario
 		lineageTag: 61e5c0fc-71b8-4a67-aa88-6afb8eaeff1a
 		summarizeBy: none
 		sourceColumn: Forma de Calcular
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDEN
+		dataType: string
+		lineageTag: e1fadd77-ac01-440f-8159-322f6675ac09
+		summarizeBy: none
+		sourceColumn: ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column Variables
+		dataType: string
+		lineageTag: 34bf3445-2a0e-427f-8bb4-137980f10fa4
+		summarizeBy: none
+		sourceColumn: Variables
+		sortByColumn: ORDEN
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 

@@ -29,11 +29,19 @@ table df_paciente_dia
 
 		annotation SummarizationSetBy = Automatic
 
+	column TIPO
+		dataType: string
+		lineageTag: 3f437045-351d-4516-8b1a-1162e3f921d1
+		summarizeBy: none
+		sourceColumn: TIPO
+
+		annotation SummarizationSetBy = Automatic
+
 	partition df_paciente_dia = m
 		mode: import
 		source =
 				let
-				  Origen = Csv.Document(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\df_paciente_dia.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  Origen = Csv.Document(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\df_paciente_dia.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
 				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
 				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"FECHA", type date}, {"ESTACION", type text}, {"PACIENTEDIA", Int64.Type}}, "es")
 				in

@@ -2,11 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "cc1229f5de6b48a7b0ad",
   "position": {
-    "x": 1224.2857142857144,
-    "y": 22.857142857142858,
-    "z": 3002,
+    "x": 1208.5714285714284,
+    "y": 22.285714285714285,
+    "z": 4000,
     "height": 94.285714285714292,
-    "width": 434.28571428571433
+    "width": 434.28571428571433,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "pageNavigator",
@@ -43,7 +44,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "10D"
                 }
               }
             }
@@ -104,6 +105,19 @@
           },
           "selector": {
             "id": "press"
+          }
+        }
+      ],
+      "pages": [
+        {
+          "properties": {
+            "showHiddenPages": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]

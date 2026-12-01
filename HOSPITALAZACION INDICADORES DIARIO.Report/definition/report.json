@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "Fluent2-CY26SU09",
@@ -68,6 +68,16 @@
           "name": "Custom8995549657900027.json",
           "path": "Custom8995549657900027.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "indicadores_2indi9799172811768223.jfif",
+          "path": "indicadores_2indi9799172811768223.jfif",
+          "type": "Image"
+        },
+        {
+          "name": "REBA-18606140075948364.png",
+          "path": "REBA-18606140075948364.png",
+          "type": "Image"
         },
         {
           "name": "unnamed_(1)017978995620709926.jpg",

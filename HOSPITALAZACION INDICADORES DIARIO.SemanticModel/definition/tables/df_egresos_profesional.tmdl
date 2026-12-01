@@ -1,0 +1,60 @@
+table df_egresos_profesional
+	lineageTag: ee352073-799d-423b-a402-bd67f560157b
+
+	column FECHA
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: de78b3af-b9ce-48c6-a665-3576ea6ef109
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ESTACION
+		dataType: string
+		lineageTag: 9dba9073-318f-4bb4-adab-e1ee85e6bcb7
+		summarizeBy: none
+		sourceColumn: ESTACION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROFESIONAL
+		dataType: string
+		lineageTag: e6eeb9cc-ff8f-40a8-91f1-3f31bbc4779f
+		summarizeBy: none
+		sourceColumn: PROFESIONAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column EGRESO
+		dataType: int64
+		formatString: 0
+		lineageTag: 77b37dba-da86-424b-9f12-0e19ffd51b1f
+		summarizeBy: sum
+		sourceColumn: EGRESO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIAS_HOSPIT
+		dataType: int64
+		formatString: 0
+		lineageTag: bfecd48d-e07a-4827-b49a-addba5e4b173
+		summarizeBy: sum
+		sourceColumn: DIAS_HOSPIT
+
+		annotation SummarizationSetBy = Automatic
+
+	partition df_egresos_profesional = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("Z:\JEFATURA\POWER BI GENERAL\HOSPITALIZACION\bases\indicador\df_egresos_profesional.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"FECHA", type date}, {"ESTACION", type text}, {"PROFESIONAL", type text}, {"EGRESO", Int64.Type}, {"DIAS_HOSPIT", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

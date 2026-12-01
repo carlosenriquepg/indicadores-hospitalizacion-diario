@@ -2,11 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "d4559aff1ce131a10e6c",
   "position": {
-    "x": 1370,
-    "y": 12,
-    "z": 10001,
+    "x": 1246.6666666666667,
+    "y": 10.666666666666666,
+    "z": 10000,
     "height": 88,
-    "width": 326
+    "width": 437.33333333333331,
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "pageNavigator",
@@ -29,7 +30,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "10D"
                 }
               }
             }
@@ -43,7 +44,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "11D"
                 }
               }
             }
@@ -57,13 +58,38 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "9D"
                 }
               }
             }
           },
           "selector": {
             "id": "selected"
+          }
+        },
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "press"
           }
         }
       ],
@@ -104,6 +130,19 @@
           },
           "selector": {
             "id": "press"
+          }
+        }
+      ],
+      "pages": [
+        {
+          "properties": {
+            "showHiddenPages": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]
